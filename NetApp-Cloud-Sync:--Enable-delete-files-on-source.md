@@ -1,6 +1,7 @@
 1. Edit the /opt/netapp/databroker/config/local.json file on the broker.
 2. JSON text must be in the format below:
 
+![](https://github.com/scottkntap/NetApp-CVO/blob/main/cloud-sync-local-json.png?raw=true)
 
 3. Restart the CS service from the cli to force CS to read the configuration options:
 > `pm2 restart all`
