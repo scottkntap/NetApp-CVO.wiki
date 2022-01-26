@@ -5,7 +5,7 @@
 ![](https://github.com/scottkntap/NetApp-CVO/blob/main/cloud-sync-local-json.png?raw=true)
 
 4. Restart the CS service from the cli to force CS to read the configuration options:
-> `pm2 restart all`
+`pm2 restart all`
 
 5. Create the sync relationship and enable the option _Delete files on source_.
 
