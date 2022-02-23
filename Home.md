@@ -7,4 +7,4 @@
 > 1. Create Roles from role definition files on the NetApp website:  [https://occm-sample-policies.s3.amazonaws.com/Setup_As_Service_3.7.3_GCP.yaml](https://occm-sample-policies.s3.amazonaws.com/Setup_As_Service_3.7.3_GCP.yaml)
 4. Assign Roles to user accounts
 
-`gcloud compute networks create [VPC_NAME] --project=[PROJECT_NAME] --description=VPC\ for\ CVO\ deployments --subnet-mode=custom --mtu=1460 --bgp-routing-mode=regional`
+``gcloud compute networks create [VPC_NAME] --project=[PROJECT_NAME] --description=VPC\ for\ CVO\ deployments --subnet-mode=custom --mtu=1460 --bgp-routing-mode=regional``
