@@ -1,9 +1,9 @@
 # Setting up CVO in GCP
 
 ## Pre-requisites to setting up Cloud Manager and CVO in Google Cloud Platform:
-1. Create a project within GCP: [https://occm-sample-policies.s3.amazonaws.com/Setup_As_Service_3.7.3_GCP.yaml](https://occm-sample-policies.s3.amazonaws.com/Setup_As_Service_3.7.3_GCP.yaml)
+1. Create a project within GCP: 
 2. Enable the required API's in your project
-3. Create Roles from role definition files on the NetApp website:
+3. Create Roles from role definition files on the NetApp website:  [https://occm-sample-policies.s3.amazonaws.com/Setup_As_Service_3.7.3_GCP.yaml](https://occm-sample-policies.s3.amazonaws.com/Setup_As_Service_3.7.3_GCP.yaml)
 A. > [https://cloud.google.com/iam/docs/creating-custom-roles#iam-custom-roles-create-gcloud](https://cloud.google.com/iam/docs/creating-custom-roles#iam-custom-roles-create-gcloud)
 4. Assign Roles to user accounts
 
